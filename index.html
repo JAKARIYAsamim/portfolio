@@ -388,6 +388,12 @@
   }
   @keyframes turn { 0%, 18% { transform: rotate(0); } 55%, 82% { transform: rotate(-90deg); } 100% { transform: rotate(0); } }
 
+  /* phones and tablets: no blur at all (no spotlight sheet, no blur-in on the info) */
+  @media (pointer: coarse) {
+    .veil { display: none; }
+    .tile > *, .tile.is-open > *, .tile > .panel-inner { filter: none !important; }
+  }
+
   /* ---------- narrow desktop windows ---------- */
   @media (max-width: 860px) {
     body { display: block; }
